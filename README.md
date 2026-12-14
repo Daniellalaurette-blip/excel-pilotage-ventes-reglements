@@ -110,6 +110,18 @@ transactions, montants et autres informations visibles dans le classeur
 sont fictifs et ne correspondent pas aux données confidentielles de
 Deviseo Fret ou de ses clients.
 
+## Projet Ecobardage — Tableau de bord de suivi de chantiers
+
+Ecobardage est un **projet réalisé en classe** pour simuler le pilotage d’une activité de chantier dans le BTP. Toutes les données du classeur sont **fictives**.
+
+Le classeur centralise la saisie hebdomadaire des chantiers, des situations de travaux facturées et des événements de sécurité. Le tableau de bord se met à jour à partir de ces saisies et peut être imprimé en A3.
+
+- **Suivi financier** — comparer le chiffre d’affaires facturé à l’objectif annuel et à l’année précédente, suivre l’avancement de la facturation et le reste à facturer par chantier.
+- **Analyse des coûts** — consulter un exemple de déboursés de chantier et les données de marge associées.
+- **Suivi de la sécurité** — centraliser les accidents du travail, les observations de sécurité et les mesures correctives.
+
+[Ouvrir ou télécharger le classeur Excel](Ecobardage_suivi_tableau_de_bord.xlsx)
+
 ## Auteur
 
 **Daniella Laurette Kenmeugne**\
