@@ -128,6 +128,10 @@ Toutes les données de ce classeur, y compris les exemples de déboursés, sont 
 
 [Automatisation de la clôture mensuelle sous Excel et VBA](Kalixo/) — projet de groupe avec un classeur de démonstration et trois exemples de reporting.
 
+## Projet Level Up Games
+
+[Rapport de pilotage Power BI](Level-Up-Games/) — projet collectif consacré à l’analyse budgétaire, à la performance commerciale et à la rentabilité.
+
 ## Auteur
 
 **Daniella Laurette Kenmeugne**\
