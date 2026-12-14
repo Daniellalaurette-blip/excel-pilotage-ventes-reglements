@@ -110,15 +110,15 @@ transactions, montants et autres informations visibles dans le classeur
 sont fictifs et ne correspondent pas aux données confidentielles de
 Deviseo Fret ou de ses clients.
 
-## Projet Ecobardage — Tableau de bord de suivi de chantiers
+## Projet Ecobardage — Tableau de bord hebdomadaire de chantiers
 
-Ecobardage est un **projet réalisé en classe** pour simuler le pilotage d’une activité de chantier dans le BTP. Toutes les données du classeur sont **fictives**.
+Ce projet réalisé en classe porte sur le pilotage d’une PME du bâtiment spécialisée dans l’isolation thermique par l’extérieur, l’étanchéité et le bardage. Les chantiers peuvent être réalisés en interne, en sous-traitance ou selon un mode mixte.
 
-Le classeur centralise la saisie hebdomadaire des chantiers, des situations de travaux facturées et des événements de sécurité. Le tableau de bord se met à jour à partir de ces saisies et peut être imprimé en A3.
+L’objectif était de concevoir un tableau de bord Excel **au format A3**, à mettre à jour après la réunion du mardi. Il devait permettre aux équipes de chantier comme aux conducteurs de travaux et chargés d’affaires de comprendre les indicateurs essentiels sans multiplier les saisies.
 
-- **Suivi financier** — comparer le chiffre d’affaires facturé à l’objectif annuel et à l’année précédente, suivre l’avancement de la facturation et le reste à facturer par chantier.
-- **Analyse des coûts** — consulter un exemple de déboursés de chantier et les données de marge associées.
-- **Suivi de la sécurité** — centraliser les accidents du travail, les observations de sécurité et les mesures correctives.
+Le classeur centralise la saisie et regroupe le suivi du chiffre d’affaires, de la facturation par chantier et de la sécurité. Il permet de comparer le chiffre d’affaires réalisé à l’objectif annuel et de suivre les accidents du travail, les signalements de sécurité et les mesures correctives.
+
+Le cahier des charges prévoyait aussi de définir les seuils vert, jaune et rouge pour suivre les coûts, l’avancement, la rentabilité et la sécurité. Un graphique par chantier devait illustrer l’évolution de la marge brute, du chiffrage initial à la fin des travaux, et permettre d’annoter les événements qui expliquent les écarts.
 
 [Ouvrir ou télécharger le classeur Excel](Ecobardage_suivi_tableau_de_bord.xlsx)
 
