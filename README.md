@@ -124,6 +124,10 @@ Toutes les données de ce classeur, y compris les exemples de déboursés, sont 
 
 [Ouvrir ou télécharger le classeur Excel](Ecobardage_suivi_tableau_de_bord.xlsx)
 
+## Projet Kalixo Conseil
+
+[Automatisation de la clôture mensuelle sous Excel et VBA](Kalixo/) — projet de groupe avec un classeur de démonstration et trois exemples de reporting.
+
 ## Auteur
 
 **Daniella Laurette Kenmeugne**\
