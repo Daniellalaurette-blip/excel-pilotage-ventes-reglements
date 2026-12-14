@@ -120,6 +120,8 @@ Le classeur centralise la saisie et regroupe le suivi du chiffre d’affaires, d
 
 Le cahier des charges prévoyait aussi de définir les seuils vert, jaune et rouge pour suivre les coûts, l’avancement, la rentabilité et la sécurité. Un graphique par chantier devait illustrer l’évolution de la marge brute, du chiffrage initial à la fin des travaux, et permettre d’annoter les événements qui expliquent les écarts.
 
+Toutes les données de ce classeur, y compris les exemples de déboursés, sont fictives et ont été créées pour le projet scolaire.
+
 [Ouvrir ou télécharger le classeur Excel](Ecobardage_suivi_tableau_de_bord.xlsx)
 
 ## Auteur
